@@ -40,7 +40,7 @@ const InputForm: React.FC<InputFormProps> = ({ onCalculate }) => {
           <img 
             src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-IN2kL2g7P9fQEzxXoHR3UlFeAEcnAr.png&w=1000&q=75" 
             alt="Target" 
-            className="inline-block w-10 h-10 mx-1 align-middle"
+            className="inline-block w-[44px] h-[44px] mx-1 align-middle"
           />{" "}
           <span className="text-black font-semibold">
             {goal ? goal : "______"}
@@ -50,7 +50,7 @@ const InputForm: React.FC<InputFormProps> = ({ onCalculate }) => {
           <img 
             src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png&w=1000&q=75" 
             alt="Calendar" 
-            className="inline-block w-10 h-10 mx-1 align-middle"
+            className="inline-block w-[44px] h-[44px] mx-1 align-middle"
           />{" "}
           <span className="text-black font-semibold">
             {days ? days : "______"}

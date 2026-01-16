@@ -76,16 +76,16 @@ const ResultsDisplay: React.FC<ResultsDisplayProps> = ({ goal, days, onReset }) 
       <div className="text-center w-full">
         <h1 className="text-[28px] md:text-[40px] leading-[1.4] font-medium text-gray-400">
           To make 
-          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-IN2kL2g7P9fQEzxXoHR3UlFeAEcnAr.png&w=1000&q=75" className="inline-block w-8 h-8 md:w-10 md:h-10 mx-2 align-middle" alt="Target" /> 
+          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-IN2kL2g7P9fQEzxXoHR3UlFeAEcnAr.png&w=1000&q=75" className="inline-block w-[36px] h-[36px] md:w-[44px] md:h-[44px] mx-2 align-middle" alt="Target" /> 
           <span className="text-black font-semibold whitespace-nowrap">{goal.toLocaleString()}</span> cedis <br />
           in 
-          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png&w=1000&q=75" className="inline-block w-8 h-8 md:w-10 md:h-10 mx-2 align-middle" alt="Calendar" /> 
+          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-ij7GEZhfmzLNlLgDJVhkST8FIm5rJV.png&w=1000&q=75" className="inline-block w-[36px] h-[36px] md:w-[44px] md:h-[44px] mx-2 align-middle" alt="Calendar" /> 
           <span className="text-black font-semibold">{days}</span> days. <br />
           You will need 
-          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-SSBtrTO0QRBRm4ldsdYVYECocsQVOk.png&w=1000&q=75" className="inline-block w-8 h-8 md:w-10 md:h-10 mx-2 align-middle" alt="Box" /> 
+          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-SSBtrTO0QRBRm4ldsdYVYECocsQVOk.png&w=1000&q=75" className="inline-block w-[36px] h-[36px] md:w-[44px] md:h-[44px] mx-2 align-middle" alt="Box" /> 
           <span className="text-black font-semibold underline underline-offset-4 decoration-black decoration-2">{stats.dailyCustomers}</span> {stats.dailyCustomers === 1 ? 'customer' : 'customers'} <br />
           a day, making you <br />
-          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-CsdmL6Mu7Mz9dPjZYw1Xq22mkGhekV.png&w=1000&q=75" className="inline-block w-8 h-8 md:w-10 md:h-10 mx-2 align-middle" alt="Profits" /> 
+          <img src="https://www.thiings.co/_next/image?url=https%3A%2F%2Flftz25oez4aqbxpq.public.blob.vercel-storage.com%2Fimage-CsdmL6Mu7Mz9dPjZYw1Xq22mkGhekV.png&w=1000&q=75" className="inline-block w-[36px] h-[36px] md:w-[44px] md:h-[44px] mx-2 align-middle" alt="Profits" /> 
           <span className="text-black font-semibold underline underline-offset-4 decoration-black decoration-2">{ppc}</span> cedis profits each.
         </h1>
       </div>
@@ -150,7 +150,7 @@ const ResultsDisplay: React.FC<ResultsDisplayProps> = ({ goal, days, onReset }) 
 
         <div className="text-center">
           <p className="text-[10px] font-black uppercase tracking-[0.4em] text-gray-400">Hustle Calculator V2.0</p>
-          <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-gray-300 mt-1">Powered by Tendo</p>
+          <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-black-300 mt-1">Powered by Tendo</p>
         </div>
       </div>
 
